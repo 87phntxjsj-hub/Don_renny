@@ -1,0 +1,2626 @@
+fileFormatVersion: 2
+guid: 3e0013a9faec144e19394eef085925f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1129877249374909101
+    second: pancha_0
+  - first:
+      213: 8611441561259365420
+    second: pancha_1
+  - first:
+      213: -6715614698241971931
+    second: pancha_2
+  - first:
+      213: 3058194622761407088
+    second: pancha_3
+  - first:
+      213: -5451153002368589727
+    second: pancha_4
+  - first:
+      213: -3920623018473659207
+    second: pancha_5
+  - first:
+      213: 6325483199003372603
+    second: pancha_6
+  - first:
+      213: 7303507875020979180
+    second: pancha_7
+  - first:
+      213: 1284451284388874050
+    second: pancha_8
+  - first:
+      213: -6062090562976932374
+    second: pancha_9
+  - first:
+      213: -1721945413000211153
+    second: pancha_10
+  - first:
+      213: -2447408250514086700
+    second: pancha_11
+  - first:
+      213: 3097501055092275523
+    second: pancha_12
+  - first:
+      213: 8961910536817883207
+    second: pancha_13
+  - first:
+      213: -6071601024531512905
+    second: pancha_14
+  - first:
+      213: -4929286259029709090
+    second: pancha_15
+  - first:
+      213: 1146032742763709597
+    second: pancha_16
+  - first:
+      213: 3334590354216841336
+    second: pancha_17
+  - first:
+      213: -727227530651315659
+    second: pancha_18
+  - first:
+      213: 7267008992088968495
+    second: pancha_19
+  - first:
+      213: -7646847508529732183
+    second: pancha_20
+  - first:
+      213: 7074380317640205970
+    second: pancha_21
+  - first:
+      213: -6231414862994240119
+    second: pancha_22
+  - first:
+      213: 2693432982968557895
+    second: pancha_23
+  - first:
+      213: 5548921889099482115
+    second: pancha_24
+  - first:
+      213: -2259749917644948380
+    second: pancha_25
+  - first:
+      213: 1501431756091312806
+    second: pancha_26
+  - first:
+      213: -8849109282866578333
+    second: pancha_27
+  - first:
+      213: 8579632653741329254
+    second: pancha_28
+  - first:
+      213: 7199148215804784677
+    second: pancha_29
+  - first:
+      213: -7724607259340385826
+    second: pancha_30
+  - first:
+      213: -2920556760853883527
+    second: pancha_31
+  - first:
+      213: 8998409684014882268
+    second: pancha_32
+  - first:
+      213: 1517434018252692774
+    second: pancha_33
+  - first:
+      213: 7984167396322956418
+    second: pancha_34
+  - first:
+      213: 2211238064883603338
+    second: pancha_35
+  - first:
+      213: 2897784802431828352
+    second: pancha_36
+  - first:
+      213: 1485217982726306785
+    second: pancha_37
+  - first:
+      213: 2418937893193609900
+    second: pancha_38
+  - first:
+      213: 4577580795067642261
+    second: pancha_39
+  - first:
+      213: 5328124126935179730
+    second: pancha_40
+  - first:
+      213: -621715338540440843
+    second: pancha_41
+  - first:
+      213: -9119288089246999752
+    second: pancha_42
+  - first:
+      213: -2265442040436574557
+    second: pancha_43
+  - first:
+      213: 8795689956446331938
+    second: pancha_44
+  - first:
+      213: 1077861564994710538
+    second: pancha_45
+  - first:
+      213: -8576121915844213303
+    second: pancha_46
+  - first:
+      213: -7577056092492832780
+    second: pancha_47
+  - first:
+      213: -1654131039171509535
+    second: pancha_48
+  - first:
+      213: 6354686676469619588
+    second: pancha_49
+  - first:
+      213: 861883870731496544
+    second: pancha_50
+  - first:
+      213: 5967549048872385123
+    second: pancha_51
+  - first:
+      213: -2376805711899648466
+    second: pancha_52
+  - first:
+      213: -6584527986870342406
+    second: pancha_53
+  - first:
+      213: -4930571529579210667
+    second: pancha_54
+  - first:
+      213: 8738287326689397204
+    second: pancha_55
+  - first:
+      213: -7371356628613054674
+    second: pancha_56
+  - first:
+      213: -3200928322660730074
+    second: pancha_57
+  - first:
+      213: -2378050639023136600
+    second: pancha_58
+  - first:
+      213: -8275646199862678106
+    second: pancha_59
+  - first:
+      213: 3608731243972278436
+    second: pancha_60
+  - first:
+      213: 1195199211063016465
+    second: pancha_61
+  - first:
+      213: 3717491749098037946
+    second: pancha_62
+  - first:
+      213: 1137780854146592555
+    second: pancha_63
+  - first:
+      213: 6943751486259872729
+    second: pancha_64
+  - first:
+      213: -5661566254586220064
+    second: pancha_65
+  - first:
+      213: -7398955832007504059
+    second: pancha_66
+  - first:
+      213: 7510697930478043976
+    second: pancha_67
+  - first:
+      213: -592190474543930575
+    second: pancha_68
+  - first:
+      213: 1096900180048187345
+    second: pancha_69
+  - first:
+      213: 8928660904623657169
+    second: pancha_70
+  - first:
+      213: 8077714079571527251
+    second: pancha_71
+  - first:
+      213: -8148425234540444055
+    second: pancha_72
+  - first:
+      213: 7139379374482515080
+    second: pancha_73
+  - first:
+      213: 3773129864028526959
+    second: pancha_74
+  - first:
+      213: -5311310817983152367
+    second: pancha_75
+  - first:
+      213: -1606534854363011666
+    second: pancha_76
+  - first:
+      213: 3898075841787740853
+    second: pancha_77
+  - first:
+      213: 377226325959896136
+    second: pancha_78
+  - first:
+      213: 4452503772230447161
+    second: pancha_79
+  - first:
+      213: 829559481588883549
+    second: pancha_80
+  - first:
+      213: 6008352584710036143
+    second: pancha_81
+  - first:
+      213: 707738805289668379
+    second: pancha_82
+  - first:
+      213: -7510063054114941885
+    second: pancha_83
+  - first:
+      213: 2572269979371989205
+    second: pancha_84
+  - first:
+      213: -3874169964517121164
+    second: pancha_85
+  - first:
+      213: 7619888127269520273
+    second: pancha_86
+  - first:
+      213: -996383108155997200
+    second: pancha_87
+  - first:
+      213: 3611450296513935283
+    second: pancha_88
+  - first:
+      213: -3865657177875547367
+    second: pancha_89
+  - first:
+      213: 438036449730670988
+    second: pancha_90
+  - first:
+      213: -8417424361687761304
+    second: pancha_91
+  - first:
+      213: 4172583398548990571
+    second: pancha_92
+  - first:
+      213: -5995296373868814743
+    second: pancha_93
+  - first:
+      213: -7877494126523521160
+    second: pancha_94
+  - first:
+      213: -1778421864260066471
+    second: pancha_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pancha_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 673
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d8637c0aed150f0800000000000000
+      internalID: -1129877249374909101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 673
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2456ee797cf18770800000000000000
+      internalID: 8611441561259365420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_2
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 673
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52925e643085dc2a0800000000000000
+      internalID: -6715614698241971931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 673
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07214bf6ec3e07a20800000000000000
+      internalID: 3058194622761407088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_4
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 673
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160248dc93d9954b0800000000000000
+      internalID: -5451153002368589727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 673
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b468a513262799c0800000000000000
+      internalID: -3920623018473659207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 674
+        width: 28
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c2c45a471a8c750800000000000000
+      internalID: 6325483199003372603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 673
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebb4e877b54b5560800000000000000
+      internalID: 7303507875020979180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_8
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 674
+        width: 28
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2470b4943a943d110800000000000000
+      internalID: 1284451284388874050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_9
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 673
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed138550c02fdba0800000000000000
+      internalID: -6062090562976932374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_10
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 673
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25528725cb6a18e0800000000000000
+      internalID: -1721945413000211153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_11
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 673
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d46fbfb92f090ed0800000000000000
+      internalID: -2447408250514086700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 577
+        width: 30
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3493c206cc88cfa20800000000000000
+      internalID: 3097501055092275523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_13
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 577
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7483cd7a62a1f5c70800000000000000
+      internalID: 8961910536817883207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_14
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 577
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1c6e279075dbba0800000000000000
+      internalID: -6071601024531512905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_15
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 577
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edee15e8348a79bb0800000000000000
+      internalID: -4929286259029709090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_16
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 577
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94c56525b687ef00800000000000000
+      internalID: 1146032742763709597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_17
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 577
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870f98e7248d64e20800000000000000
+      internalID: 3334590354216841336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_18
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 577
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532d4a4f96e58e5f0800000000000000
+      internalID: -727227530651315659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_19
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 577
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d48011d2a99d460800000000000000
+      internalID: 7267008992088968495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_20
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 577
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5218aa4b0f0e590800000000000000
+      internalID: -7646847508529732183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_21
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 577
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296a5feca6f3d2260800000000000000
+      internalID: 7074380317640205970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_22
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 577
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d832392319589a0800000000000000
+      internalID: -6231414862994240119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_23
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 577
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7416920170ff06520800000000000000
+      internalID: 2693432982968557895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 481
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3040a260f0bb10d40800000000000000
+      internalID: 5548921889099482115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_25
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 481
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cfd8d2c61c3a0e0800000000000000
+      internalID: -2259749917644948380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_26
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 481
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa405c2a3826d410800000000000000
+      internalID: 1501431756091312806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_27
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 481
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c3028edf5a13580800000000000000
+      internalID: -8849109282866578333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_28
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 481
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b0895117af01770800000000000000
+      internalID: 8579632653741329254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_29
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 481
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5207e68d82388e360800000000000000
+      internalID: 7199148215804784677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_30
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 481
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1dc95df9eacc490800000000000000
+      internalID: -7724607259340385826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_31
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 481
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97550fa89191877d0800000000000000
+      internalID: -2920556760853883527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_32
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 481
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd54279ee5c0ec70800000000000000
+      internalID: 8998409684014882268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_33
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 481
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d9b0c23320f0510800000000000000
+      internalID: 1517434018252692774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_34
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 481
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284d51de1f57dce60800000000000000
+      internalID: 7984167396322956418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_35
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 481
+        width: 34
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87953bed45efae10800000000000000
+      internalID: 2211238064883603338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 385
+        width: 28
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0818978bceff63820800000000000000
+      internalID: 2897784802431828352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_37
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 385
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb7c62e2ed8c9410800000000000000
+      internalID: 1485217982726306785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_38
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 385
+        width: 28
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca27981a23bc19120800000000000000
+      internalID: 2418937893193609900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_39
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 385
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59138a4ea75d68f30800000000000000
+      internalID: 4577580795067642261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_40
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 385
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1e821f9ac41f940800000000000000
+      internalID: 5328124126935179730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_41
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 385
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2a2ee81393f57f0800000000000000
+      internalID: -621715338540440843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_42
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 385
+        width: 28
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b5bf38cc7c17180800000000000000
+      internalID: -9119288089246999752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_43
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 385
+        width: 30
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6ba8097788f80e0800000000000000
+      internalID: -2265442040436574557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_44
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 385
+        width: 28
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2246470f961901a70800000000000000
+      internalID: 8795689956446331938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_45
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 385
+        width: 34
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c6e82f16555fe00800000000000000
+      internalID: 1077861564994710538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_46
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 385
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5c9a74e8e7bf880800000000000000
+      internalID: -8576121915844213303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_47
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 385
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff51cbf0a3e8d690800000000000000
+      internalID: -7577056092492832780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_48
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 289
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e20c3675985b09e0800000000000000
+      internalID: -1654131039171509535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_49
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 289
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b11e91dd1603850800000000000000
+      internalID: 6354686676469619588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_50
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 289
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ce69060d606fb00800000000000000
+      internalID: 861883870731496544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_51
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 289
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a32c51e3ef0d250800000000000000
+      internalID: 5967549048872385123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_52
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 289
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e1a124cc3e30fd0800000000000000
+      internalID: -2376805711899648466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_53
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 289
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afca9f8aeae0f94a0800000000000000
+      internalID: -6584527986870342406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_54
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 297
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558d6cf2157139bb0800000000000000
+      internalID: -4930571529579210667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_55
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 298
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d98e94b602a44970800000000000000
+      internalID: 8738287326689397204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_56
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 297
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f3cce833ea3b990800000000000000
+      internalID: -7371356628613054674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_57
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 289
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bf15856a40493d0800000000000000
+      internalID: -3200928322660730074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_58
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 289
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0a2231b877ffed0800000000000000
+      internalID: -2378050639023136600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_59
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 289
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adaf52a0aff62d80800000000000000
+      internalID: -8275646199862678106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_60
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 193
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a832de42f9c41230800000000000000
+      internalID: 3608731243972278436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_61
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 193
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cfc3b9953369010800000000000000
+      internalID: 1195199211063016465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_62
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 193
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab22f68bc0f279330800000000000000
+      internalID: 3717491749098037946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_63
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 193
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fe5ab98a53acf00800000000000000
+      internalID: 1137780854146592555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_64
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 193
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d34c1bef292d5060800000000000000
+      internalID: 6943751486259872729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_65
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 193
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1bc0bdc731e61b0800000000000000
+      internalID: -5661566254586220064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_66
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 204
+        width: 28
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f43644fd0a15990800000000000000
+      internalID: -7398955832007504059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_67
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 208
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843c76179fb5b3860800000000000000
+      internalID: 7510697930478043976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_68
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 208
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1336075a6ed18c7f0800000000000000
+      internalID: -592190474543930575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_69
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 193
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df85d1f6e8f83f00800000000000000
+      internalID: 1096900180048187345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_70
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 193
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0d20469c9f8eb70800000000000000
+      internalID: 8928660904623657169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_71
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 193
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3564806682ec91070800000000000000
+      internalID: 8077714079571527251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_72
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 97
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9664360eb6afaee80800000000000000
+      internalID: -8148425234540444055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_73
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 97
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884e7cc07bb241360800000000000000
+      internalID: 7139379374482515080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_74
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 97
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6996d4de99dc5430800000000000000
+      internalID: 3773129864028526959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_75
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 97
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fbc6a93fe6a46b0800000000000000
+      internalID: -5311310817983152367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_76
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 97
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5a86ecf0174b9e0800000000000000
+      internalID: -1606534854363011666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_77
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 97
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b24a41435fb81630800000000000000
+      internalID: 3898075841787740853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_78
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 97
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ce3c6485d2c3500800000000000000
+      internalID: 377226325959896136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_79
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 97
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930f1e827987acd30800000000000000
+      internalID: 4452503772230447161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_80
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 97
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50a92c04ff238b00800000000000000
+      internalID: 829559481588883549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_81
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 97
+        width: 28
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa11f897d4f16350800000000000000
+      internalID: 6008352584710036143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_82
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 97
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fcc0391b462d900800000000000000
+      internalID: 707738805289668379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_83
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 97
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34491ba3175e6c790800000000000000
+      internalID: -7510063054114941885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_84
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1
+        width: 30
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d86ed2fae982b320800000000000000
+      internalID: 2572269979371989205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_85
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473287981fe2c3ac0800000000000000
+      internalID: -3874169964517121164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_86
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1
+        width: 30
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193cd1e31e74fb960800000000000000
+      internalID: 7619888127269520273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_87
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3892a97d22c22f0800000000000000
+      internalID: -996383108155997200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_88
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b731bf09e27e1230800000000000000
+      internalID: 3611450296513935283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_89
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bf941274d6a5ac0800000000000000
+      internalID: -3865657177875547367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_90
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81bed884d7341600800000000000000
+      internalID: 438036449730670988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_91
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eb1e5f32d4f2b80800000000000000
+      internalID: -8417424361687761304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_92
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 2
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a64326e7ef7e930800000000000000
+      internalID: 4172583398548990571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_93
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 8
+        width: 30
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e9c5066bd6ccca0800000000000000
+      internalID: -5995296373868814743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_94
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 8
+        width: 30
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877e65424d48da290800000000000000
+      internalID: -7877494126523521160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pancha_95
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 8
+        width: 30
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953adf7acb6c157e0800000000000000
+      internalID: -1778421864260066471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pancha_0: -1129877249374909101
+      pancha_1: 8611441561259365420
+      pancha_10: -1721945413000211153
+      pancha_11: -2447408250514086700
+      pancha_12: 3097501055092275523
+      pancha_13: 8961910536817883207
+      pancha_14: -6071601024531512905
+      pancha_15: -4929286259029709090
+      pancha_16: 1146032742763709597
+      pancha_17: 3334590354216841336
+      pancha_18: -727227530651315659
+      pancha_19: 7267008992088968495
+      pancha_2: -6715614698241971931
+      pancha_20: -7646847508529732183
+      pancha_21: 7074380317640205970
+      pancha_22: -6231414862994240119
+      pancha_23: 2693432982968557895
+      pancha_24: 5548921889099482115
+      pancha_25: -2259749917644948380
+      pancha_26: 1501431756091312806
+      pancha_27: -8849109282866578333
+      pancha_28: 8579632653741329254
+      pancha_29: 7199148215804784677
+      pancha_3: 3058194622761407088
+      pancha_30: -7724607259340385826
+      pancha_31: -2920556760853883527
+      pancha_32: 8998409684014882268
+      pancha_33: 1517434018252692774
+      pancha_34: 7984167396322956418
+      pancha_35: 2211238064883603338
+      pancha_36: 2897784802431828352
+      pancha_37: 1485217982726306785
+      pancha_38: 2418937893193609900
+      pancha_39: 4577580795067642261
+      pancha_4: -5451153002368589727
+      pancha_40: 5328124126935179730
+      pancha_41: -621715338540440843
+      pancha_42: -9119288089246999752
+      pancha_43: -2265442040436574557
+      pancha_44: 8795689956446331938
+      pancha_45: 1077861564994710538
+      pancha_46: -8576121915844213303
+      pancha_47: -7577056092492832780
+      pancha_48: -1654131039171509535
+      pancha_49: 6354686676469619588
+      pancha_5: -3920623018473659207
+      pancha_50: 861883870731496544
+      pancha_51: 5967549048872385123
+      pancha_52: -2376805711899648466
+      pancha_53: -6584527986870342406
+      pancha_54: -4930571529579210667
+      pancha_55: 8738287326689397204
+      pancha_56: -7371356628613054674
+      pancha_57: -3200928322660730074
+      pancha_58: -2378050639023136600
+      pancha_59: -8275646199862678106
+      pancha_6: 6325483199003372603
+      pancha_60: 3608731243972278436
+      pancha_61: 1195199211063016465
+      pancha_62: 3717491749098037946
+      pancha_63: 1137780854146592555
+      pancha_64: 6943751486259872729
+      pancha_65: -5661566254586220064
+      pancha_66: -7398955832007504059
+      pancha_67: 7510697930478043976
+      pancha_68: -592190474543930575
+      pancha_69: 1096900180048187345
+      pancha_7: 7303507875020979180
+      pancha_70: 8928660904623657169
+      pancha_71: 8077714079571527251
+      pancha_72: -8148425234540444055
+      pancha_73: 7139379374482515080
+      pancha_74: 3773129864028526959
+      pancha_75: -5311310817983152367
+      pancha_76: -1606534854363011666
+      pancha_77: 3898075841787740853
+      pancha_78: 377226325959896136
+      pancha_79: 4452503772230447161
+      pancha_8: 1284451284388874050
+      pancha_80: 829559481588883549
+      pancha_81: 6008352584710036143
+      pancha_82: 707738805289668379
+      pancha_83: -7510063054114941885
+      pancha_84: 2572269979371989205
+      pancha_85: -3874169964517121164
+      pancha_86: 7619888127269520273
+      pancha_87: -996383108155997200
+      pancha_88: 3611450296513935283
+      pancha_89: -3865657177875547367
+      pancha_9: -6062090562976932374
+      pancha_90: 438036449730670988
+      pancha_91: -8417424361687761304
+      pancha_92: 4172583398548990571
+      pancha_93: -5995296373868814743
+      pancha_94: -7877494126523521160
+      pancha_95: -1778421864260066471
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
